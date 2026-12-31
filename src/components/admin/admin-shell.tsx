@@ -5,6 +5,7 @@ import { useState } from 'react'
 import { Bell, ClipboardList, ExternalLink, FolderTree, LayoutDashboard, LifeBuoy, LogOut, Menu, Package, Settings, Users, X } from 'lucide-react'
 import { signOutAction } from '@/actions/auth'
 import { cn } from '@/lib/utils'
+import { PoweredBy } from '../powered-by'
 
 export type AdminNavItem = {
   href: string
@@ -127,6 +128,7 @@ export function AdminShell({ nav, user, unread, children }: { nav: AdminNavItem[
           </div>
         </header>
         <main id="main" className="min-w-0 px-4 py-5 sm:px-6 sm:py-6 lg:px-8">{children}</main>
+        <PoweredBy className="px-4 pb-4" />
       </div>
     </div>
   )

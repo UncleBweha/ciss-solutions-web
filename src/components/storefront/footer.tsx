@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { ChevronDown, Clock, Mail, MapPin, Phone } from 'lucide-react'
 import type { BusinessSettings } from '@/types/catalog'
 import { whatsappLink } from '@/lib/contact'
+import { PoweredBy } from '../powered-by'
 import { Logo } from './logo'
 
 const columns: { title: string; links: [string, string][] }[] = [
@@ -147,7 +148,7 @@ export function Footer({ business }: { business: BusinessSettings }) {
             <p>
               © {year} {business.name}. All rights reserved.
             </p>
-            <p className="mt-0.5 text-xs">Developed By: Neurospark Technologies</p>
+            <PoweredBy className="mt-0.5" />
           </div>
           {socials.length ? (
             <div className="flex items-center gap-2">
